@@ -1,0 +1,13 @@
+context,metric,value
+T3,agents_mean_hours_before,27.7633
+T3,agents_mean_hours_after,25.2967
+T3,mean_difference_hours,2.4667
+T5,call_share_Bengaluru,0.3239
+T5,call_share_Delhi,0.3564
+T5,call_share_Hyderabad,0.5013
+T5,call_share_Mumbai,0.324
+C4,iqr_fence_k1.0_hours,50.9
+C4,iqr_fence_k1.5_hours,59.9
+C4,iqr_fence_k3.0_hours,86.9
+C4,zscore3_cutoff_hours,76.179
+C3,share_over_24h,0.4336
